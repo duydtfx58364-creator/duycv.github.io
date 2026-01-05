@@ -1,0 +1,218 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif, Tahoma; 
+  font-size: 10pt;
+}
+
+.cv-document {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.cv-page {
+  width: 100%;
+  max-width: 1500px; /* Quy định chiều rộng tối đa */
+  margin: 0 auto;
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0.5);
+  background-color: #fff;
+  position: relative;
+  padding: 40px;
+}
+
+/* Ẩn các quy tắc display/grid cũ, dùng Bootstrap row/col */
+#hocvan, #kinhnghiem, #hoatdong, #kynang, #sothich {
+  /* Các thuộc tính này không cần thiết vì đã dùng Bootstrap column */
+}
+
+
+/* Phần Mục tiêu và Thông tin cá nhân - dùng grid 2 cột của Bootstrap */
+.muctieunghenghiepvathongtincanhan {
+  color: black;
+  /* Đã dùng Bootstrap: display: grid; grid-template-columns: 50% 50%; */
+}
+
+/* Phần Kinh nghiệm đến Sở thích - dùng grid của Bootstrap 12 cột */
+.kinhnghiemdenkynang {
+  /* Đã dùng Bootstrap: grid-template-columns: 1fr 1fr 1fr; */
+  padding: 0; /* Xóa padding/margin cũ để Bootstrap container quản lý */
+  margin: 0 auto;
+}
+
+/* Phần Chứng chỉ - Giải thưởng - dùng grid của Bootstrap 12 cột */
+.chungchigiaithuong {
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px;
+  background-color: rgb(241, 235, 235);
+  max-width: 1500px;
+}
+
+/* Loại bỏ các quy tắc layout chứng chỉ cũ, dùng card và grid Bootstrap */
+.chungchi, .chungchi1, .chungchi2, .chungchi3 {
+  /* Loại bỏ */
+}
+
+/* Navbar */
+.topnav {
+  overflow: hidden;
+  background-color: white;
+  display: flex;
+  border: 1px solid rgb(236, 221, 221);
+  justify-content: space-around;
+}
+
+.topnav a {
+  color: black;
+  text-align: center;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* Dự án */
+.Duan {
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px; 
+  max-width: 1500px;
+}
+
+/* Contact */
+.contact {
+  align-items: center;
+  display: flex;
+  padding: 40px; 
+  margin: 0 auto;
+  width: 100%; /* Đảm bảo contact chiếm đủ chiều rộng */
+  max-width: 1500px;
+  justify-content: space-around;
+}
+
+.thongtincoban {
+  padding-left: 50px;
+  background-color: rgb(244, 233, 233);
+}
+.muctieunghenghiep {
+  padding-left: 50px;
+  padding-right: 50px;
+  background-color: rgb(249, 244, 244);
+}
+
+
+.section {
+  border: solid 1px #ddd; 
+  padding: 10px;
+}
+
+/* Sở thích */
+.hobby {
+  display: inline-block;
+  margin-right: 30px;
+  margin-left: 5px;
+  text-align: center;
+}
+
+.hobby .icon {
+  padding-top: 9px;
+  margin-bottom: 10px;
+  width: 59px;
+  height: 50px;
+  border: solid 1px black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 24px; /* Điều chỉnh font-size icon */
+}
+
+h1 {
+  color: #0e2452;
+}
+
+
+.hocvan {
+  margin-top: 10px; 
+  margin-bottom: 30px;
+}
+
+.kinhnghiemlamviec {
+  margin-top: 10px; 
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 30px;
+}
+
+/* Kỹ năng */
+.kynang {
+  display: block; /* Chỉnh thành block để mỗi kỹ năng 1 dòng */
+  width: 100%;
+  height: auto;
+  margin-top: 15px; /* Giảm margin để đỡ tốn chỗ */
+  margin-bottom: 8px;
+}
+
+.skill-bars {
+  margin-bottom: 6px;
+}
+
+/* Thanh kỹ năng */
+.span {
+  background: #199cdb;
+  display: inline-block;
+  height: 3px;
+  margin-right: 10px;
+  width: 45px;
+  border-radius: 2px;
+}
+
+.spanx {
+  background: grey;
+  display: inline-block;
+  height: 3px;
+  margin-right: 10px;
+  width: 45px;
+  border-radius: 2px;
+}
+
+.section-content {
+  max-height: 0px;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+  display:none;
+  
+}
+
+.section-content.open {
+  max-height: 2000px; /* đủ lớn */
+  opacity: 1;
+}
+.section {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  cursor: default;
+}
+
+.section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+
+.section:hover {
+  opacity: 1;
+  visibility: visible;
+}
+
+.section-header {
+  cursor: pointer;
+}
+
+.view-btn {
+  pointer-events: auto;
+  opacity: 1;
+  visibility: visible;
+}

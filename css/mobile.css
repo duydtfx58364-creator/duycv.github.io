@@ -1,0 +1,246 @@
+/* Xóa các quy tắc cũ không cần thiết do đã dùng Bootstrap */
+#hocvan, #kinhnghiem, #hoatdong, #kynang, #sothich {
+
+  text-align: start !important;
+}
+
+.giaidoan, .daihoc, .congty, .giaithuong {
+  display: block !important;
+}
+
+/* Mobile: Navbar các item xếp dọc, icon + text */
+.topnav .navbar-nav {
+  flex-direction: column !important;  /* Ép dọc */
+  gap: 20px !important;               /* Khoảng cách dọc giữa các item */
+  width: 100%;
+}
+
+.topnav .nav-item {
+  text-align: center;
+  width: 100%;
+}
+
+.topnav .nav-text {
+  display: block;                     /* Hiện text */
+  font-size: 16px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.topnav .navbar-center-text {
+  display: none !important;           /* Ẩn phần tên giữa */
+}
+
+.topnav .nav-link {
+  padding: 15px !important;
+  font-size: 18px;
+}
+
+.topnav i {
+  font-size: 30px !important;         /* Icon lớn hơn trên mobile */
+}
+
+/* Mobile: Style cho phần Mục tiêu nghề nghiệp + Thông tin cá nhân */
+.muctieunghenghiepvathongtincanhan {
+  margin-top: 30px;           /* Khoảng cách với navbar/banner */
+  padding: 0 15px;             /* Thêm lề trái phải để không sát viền màn hình */
+}
+
+.muctieunghenghiep,
+.thongtincoban {
+  border: 1px solid #ddd;     /* Giữ viền nhẹ như tablet */
+  background-color: #f8f9fa;  /* Nền xám nhạt */
+  border-radius: 8px;         /* Bo góc nhẹ cho đẹp trên mobile */
+  padding: 20px;              /* Padding rộng, dễ đọc */
+  margin-bottom: 25px;        /* Khoảng cách giữa 2 khối khi xếp dọc */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Bóng nhẹ (tùy chọn, nhìn hiện đại hơn) */
+}
+
+.section-title {
+  font-size: 24px !important; /* Tiêu đề nhỏ hơn tablet một chút, vừa màn hình */
+  font-weight: bold;
+  color: #007bff;             /* Màu xanh dương nổi bật */
+  margin-bottom: 15px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 8px;
+  text-align: center;         /* Căn giữa tiêu đề trên mobile cho đẹp */
+}
+
+.muctieunghenghiep p,
+.thongtincoban p {
+  font-size: 15px;            /* Chữ vừa phải, dễ đọc trên điện thoại */
+  line-height: 1.7;
+  color: #333;
+  text-align: justify;        /* Căn đều 2 bên cho chuyên nghiệp */
+}
+
+/* Mobile: Phần Kinh nghiệm → Kỹ năng - xếp dọc 1 cột */
+.kinhnghiemdenkynang {
+  padding: 0 15px;             /* Lề trái phải để không sát viền màn hình */
+  margin-top: 30px;
+}
+
+.kinhnghiemdenkynang .section {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 25px 20px;
+  margin-bottom: 25px;         /* Khoảng cách giữa các section */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Bóng nhẹ cho hiện đại */
+  text-align: center;          /* Căn giữa toàn bộ nội dung trên mobile */
+}
+
+.kinhnghiemdenkynang .section-title {
+  font-size: 24px !important;
+  font-weight: bold;
+  color: #333;
+  margin: 15px 0;
+}
+
+/* Icon lớn phía trên tiêu đề */
+.kinhnghiemdenkynang i {
+  color: #007bff;
+  font-size: 40px !important;
+}
+
+/* Nội dung: thêm dấu chấm tròn xanh cho từng mục */
+.congty,
+.daihoc,
+.giaithuong,
+.kynang {
+  position: relative;
+  padding-left: 30px;
+  text-align: left;            /* Chỉ nội dung căn trái cho dễ đọc */
+  margin-bottom: 18px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.congty::before,
+.daihoc::before,
+.giaithuong::before,
+.kynang::before {
+  content: "•";
+  color: #007bff;
+  font-weight: bold;
+  position: absolute;
+  left: 5px;
+  font-size: 28px;
+  top: -2px;
+}
+
+/* Thời gian (giaidoan) */
+.giaidoan {
+  color: #007bff;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Thanh kỹ năng */
+.span, .spanx {
+  display: inline-block;
+  width: 40px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 3px;
+  vertical-align: middle;
+}
+
+.span { background: #007bff; }
+.spanx { background: #ccc; }
+
+/* Sở thích: icon lớn, xếp ngang nếu đủ chỗ, hoặc dọc */
+.hobby {
+  display: inline-block;
+  margin: 15px;
+}
+
+.hobby i {
+  font-size: 40px !important;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.hobby div {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+
+.chungchigiaithuong h2 {
+  font-size: 24px !important;
+}
+
+.chungchigiaithuong .card {
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.chungchigiaithuong .card:hover {
+  transform: translateY(-5px);
+}
+
+
+.chungchigiaithuong img {
+  max-height: 180px;              /* Giới hạn chiều cao ảnh trên mobile */
+  padding: 15px;                  /* Khoảng trống quanh ảnh */
+  background-color: #f8f9fa;
+  object-fit: contain;
+}
+
+
+.chungchigiaithuong .card-body {
+  padding: 20px 15px;
+}
+
+.chungchigiaithuong .card-title {
+  font-size: 18px !important;
+  line-height: 1.4;
+}
+
+.chungchigiaithuong .card-text {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Đảm bảo card full width và khoảng cách đều */
+.chungchigiaithuong .row {
+  padding: 0 10px;
+}
+
+.section-content {
+  max-height: 0 !important;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.section-content.open {
+  max-height: 2000px !important; /* đủ lớn */
+  opacity: 1;
+}
+
+.section {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+.section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.view-btn {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.section:hover .view-btn {
+  opacity: 1;
+  visibility: visible;
+}
+
+.section-header {
+  cursor: pointer;
+}

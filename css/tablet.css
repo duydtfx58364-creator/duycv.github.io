@@ -1,0 +1,207 @@
+/* Xóa các quy tắc cũ không cần thiết do đã dùng Bootstrap */
+#hocvan, #kinhnghiem, #hoatdong, #kynang, #sothich {
+
+  text-align: start !important;
+}
+
+.giaidoan, .daihoc, .congty, .giaithuong {
+  display: block !important;
+}
+
+/* Tablet: Navbar ngang, icon + text, ẩn tên giữa */
+.topnav .navbar-nav {
+  flex-direction: row !important;     /* Ép ngang */
+  gap: 40px !important;               /* Khoảng cách giữa các item */
+  gap: 30px !important; /* Giảm khoảng cách giữa các mục */
+}
+
+.topnav .nav-item {
+  text-align: center;
+}
+
+.topnav .nav-text {
+display: block;
+  font-size: 14px;
+  margin-top: 0; /* Loại bỏ margin-top cũ */
+}
+
+.topnav .navbar-center-text {
+  display: none !important;           /* Ẩn hoàn toàn phần tên giữa */
+}
+
+.topnav .nav-link {
+
+  padding: 10px 15px !important;
+  
+}
+
+/* Tablet: Style riêng cho phần Mục tiêu + Thông tin cá nhân */
+.muctieunghenghiepvathongtincanhan {
+  margin-top: 40px;  /* Khoảng cách với banner */
+}
+
+.section-title {
+  font-size: 28px !important;  /* Lớn như hình */
+  margin-bottom: 20px;
+  border-bottom: 2px solid #007bff;  
+  padding-bottom: 10px;
+}
+
+.muctieunghenghiep, .thongtincoban {
+  border: 1px solid #ddd;  
+  background-color: #f8f9fa;  
+}
+
+.muctieunghenghiep p, .thongtincoban p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+
+/* Tablet: Layout Kinh nghiệm → Kỹ năng */
+.kinhnghiemdenkynang .section {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 30px 20px;
+  min-height: 350px; /* Giúp các khối cân bằng chiều cao */
+}
+
+.kinhnghiemdenkynang .section-title {
+  font-size: 28px !important;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.kinhnghiemdenkynang i {
+  color: #007bff;
+}
+
+/* Nội dung danh sách: dùng dấu chấm tròn xanh */
+.kynang, .congty, .daihoc, .giaithuong {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  text-align: left; /* Căn trái nội dung */
+}
+
+.kynang::before,
+.congty::before,
+.daihoc::before,
+.giaithuong::before {
+  content: "•";
+  color: #007bff;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  font-size: 24px;
+  line-height: 1;
+}
+
+/* Thanh kỹ năng */
+.span, .spanx {
+  display: inline-block;
+  width: 45px;
+  height: 4px;
+  margin-right: 8px;
+  border-radius: 2px;
+}
+
+.span { background: #007bff; }
+.spanx { background: #ccc; }
+
+/* Sở thích icon lớn */
+.hobby .icon {
+  font-size: 40px !important;
+  margin-bottom: 10px;
+}
+
+/* Tablet: Chứng chỉ - Giải thưởng - 2 cột, ảnh co giãn an toàn */
+.chungchigiaithuong .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chungchigiaithuong .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+.chungchigiaithuong img {
+  max-width: 100%;
+  max-height: 200px;           /* Giới hạn chiều cao để không quá to trên tablet */
+  object-fit: contain;         /* Giữ nguyên tỷ lệ, không bị méo */
+  padding: 10px;               /* Tạo khoảng trống quanh ảnh cho đẹp */
+  background-color: #f8f9fa;   /* Nền nhạt nếu ảnh trong suốt */
+}
+
+/* Card body chữ rõ ràng hơn trên tablet */
+.chungchigiaithuong .card-body {
+  padding: 20px;
+}
+
+.chungchigiaithuong .card-title {
+  font-size: 18px;
+  color: #0d6efd;              /* Màu xanh primary */
+}
+
+.chungchigiaithuong .card-text {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Căn giữa chứng chỉ thứ 3 khi nó xuống dòng (2 cột) */
+@media (min-width: 768px) and (max-width: 991px) {
+  /* Điều chỉnh cột cuối (thứ 3) để nó căn giữa khi đứng một mình */
+  .chungchigiaithuong .col-md-12:last-child {
+    max-width: 50%;
+    flex: 0 0 50%;
+    margin: 0 auto;
+  }
+  /* Điều chỉnh 2 cột đầu (dùng col-md-6) */
+  .chungchigiaithuong .col-md-6 {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+}
+
+
+.section {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+.section-content {
+  max-height: 0 !important;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.section-content.open {
+  max-height: 2000px !important; /* đủ lớn */
+  opacity: 1;
+}
+
+.section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.view-btn {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.section:hover .view-btn {
+  opacity: 1;
+  visibility: visible;
+}
+
+.section-header {
+  cursor: pointer;
+}

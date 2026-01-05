@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Assignment 03</title>
+  <meta name="robots" content="noindex" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet" 
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+        crossorigin="anonymous">
+
+  <link rel="stylesheet" href="css/laptop.css" media="(min-width: 992px)">
+  <link rel="stylesheet" href="css/tablet.css" media="(min-width: 768px) and (max-width: 991px)">
+  <link rel="stylesheet" href="css/mobile.css" media="(max-width: 767px)">
+</head>
+
+<body>
+  <div class="cv-document">
+    <div class="cv-page container my-5">
+
+      <!-- Banner -->
+      <div class="position-relative mb-5">
+        <img src="images/banner.jpg" class="img-fluid w-100 rounded" 
+             alt="Banner" style="height: 400px; object-fit: cover;">
+
+        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+          <h1 class="display-5 fw-bold text-white">Đặng Thế Duy</h1>
+          <p class="fs-4">Project Developer</p>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="topnav navbar navbar-light bg-white border-bottom shadow-sm mb-5">
+        <div class="container-fluid justify-content-center position-relative">
+          <ul class="navbar-nav d-flex flex-row gap-4 gap-md-5">
+            <li class="nav-item text-center border-end">
+              <a class="nav-link text-primary" href="#thongtin"><i class="fas fa-user fa-1x text-blue me-2"></i><span class="nav-text text-black">THÔNG TIN</span></a>
+            </li>
+            <li class="nav-item text-center border-end">
+              <a class="nav-link text-primary" href="#lylịch"><i class="fas fa-file-alt fa-1x text-blue me-2"></i><span class="nav-text text-black">LÝ LỊCH</span></a>
+            </li>
+            <li class="nav-item border-end">
+              <a class="nav-link fw-bold" href="#"></a>
+            </li>
+            <li class="nav-item text-center border-end">
+              <a class="nav-link text-primary" href="#chungchi"><i class="fas fa-envelope fa-1x text-blue me-2"></i><span class="nav-text text-black">CHỨNG CHỈ</span></a>
+            </li>
+            <li class="nav-item text-center">
+              <a class="nav-link text-primary" href="#duan"><i class="fas fa-star fa-1x text-blue me-2"></i><span class="nav-text text-black">DỰ ÁN</span></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Thông tin cá nhân & Mục tiêu nghề nghiệp -->
+      <div class="muctieunghenghiepvathongtincanhan row g-4 mb-5" id="thongtin">
+        <div class="thongtincoban col-md-6 bg-light p-4 rounded shadow-sm">
+          <!-- FORM NHẬP EMAIL -->
+          <div id="email-gate">
+            <h2 class="section-title text-primary fw-bold text-black">Xác thực email</h2>
+            <input type="email" id="emailInput" class="form-control mb-2" placeholder="Nhập email của bạn" required>
+            <small class="text-muted d-block mb-3">Hãy nhập email để tiếp tục</small>
+            <button type="button" class="btn btn-primary" onclick="showInfo()">Xem thông tin</button>
+          </div>
+
+          <!-- THÔNG TIN CÁ NHÂN (ẨN BAN ĐẦU) -->
+          <div id="personal-info" style="display: none;">
+            <h2 class="section-title text-primary fw-bold text-black">Thông tin cá nhân</h2>
+            <p class="mb-0">
+              <strong>Giới tính</strong>: Nam<br>
+              <strong>Ngày sinh</strong>: 08/09/1990<br>
+              <strong>Email</strong>: dangtheduymtk6@gmail.com<br>
+              <strong>Địa chỉ</strong>: Hà Nội, Việt Nam<br>
+              <strong>Website</strong>:
+            </p>
+          </div>
+        </div>
+
+        <div class="muctieunghenghiep col-md-6 bg-light p-4 rounded shadow-sm">
+          <h2 class="section-title text-primary fw-bold text-black">Mục tiêu nghề nghiệp</h2>
+          <p class="mb-0">
+            Là một người đã có kinh nghiệm đi làm trên mười năm trong lĩnh vực kinh doanh. 
+            Tôi mong muốn mình sẽ đi làm việc với vị trí Fullstack Developer sau khi tốt nghiệp 
+            chương trình kỹ sư phần mềm của Funix để có thể làm việc và trải nghiệm thực tế trong 
+            lĩnh vực phần mềm.
+          </p>
+        </div>
+      </div>
+
+      <!-- Kinh nghiệm, Học vấn, Hoạt động, Kỹ năng, Sở thích -->
+      <div class="kinhnghiemdenkynang container" id="lylịch">
+        <div class="row g-4 mb-4">
+          <!-- CỘT TRÁI -->
+          <div class="col-lg-6">
+            <div class="row g-4">
+
+              <!-- KINH NGHIỆM -->
+              <div class="col-12">
+                <div class="section bg-light rounded shadow-sm p-4 text-center text-md-start">
+                  <i class="fas fa-briefcase fa-3x mb-3 text-secondary"></i>
+                  <h2 class="section-title fw-bold section-header">Kinh nghiệm</h2>
+
+                  <div class="more-content" style="display: none;">
+                    <div class="congty mb-3">
+                      <strong>Công ty TNHH Nanotech Việt Nam</strong><br>
+                      <div class="giaidoan text-primary fw-bold">11/2012 - 04/2016</div>
+                      Nhân viên chăm sóc khách hàng
+                    </div>
+                    <div class="congty">
+                      <strong>Công ty TNHH Lectra Việt Nam</strong><br>
+                      <div class="giaidoan text-primary fw-bold">05/2016 - Hiện tại</div>
+                      Nhân viên quản lý dự án
+                    </div>
+                  </div>
+
+                  <button class="btn btn-outline-primary btn-sm mt-3 view-btn" onclick="toggleMore(this)">
+                    View More
+                  </button>
+                </div>
+              </div>
+
+              <!-- HỌC VẤN -->
+              <div class="col-12">
+                <div class="section bg-light rounded shadow-sm p-4 text-center text-md-start">
+                  <i class="fas fa-graduation-cap fa-3x mb-3 text-secondary"></i>
+                  <h2 class="section-title fw-bold section-header">Học vấn</h2>
+
+                  <div class="more-content" style="display: none;">
+                    <div class="hocvan mb-3">
+                      <strong>ĐH SPKT Hưng Yên</strong><br>
+                      <div class="giaidoan text-primary fw-bold">09/2008 - 09/2012</div>
+                      Kỹ sư quản lý môi trường
+                    </div>
+                    <div class="hocvan">
+                      <strong>Funix</strong><br>
+                      <div class="giaidoan text-primary fw-bold">02/2025 - 02/2028</div>
+                      Kỹ sư phần mềm
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-primary btn-sm mt-3 view-btn" onclick="toggleMore(this)">
+                    View More
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CỘT PHẢI -->
+          <div class="col-lg-6">
+            <div class="row g-4">
+
+              <!-- HOẠT ĐỘNG -->
+              <div class="col-12">
+                <div class="section bg-light rounded shadow-sm p-4 text-center text-md-start">
+                  <i class="fas fa-trophy fa-3x mb-3 text-secondary"></i>
+                  <h2 class="section-title fw-bold section-header">Hoạt động</h2>
+
+                  <div class="more-content" style="display: none;">
+                    <strong>Global Sales Championship</strong><br>
+                    <div class="giaidoan text-primary fw-bold">01/2025</div>
+                  </div>
+
+                  <button class="btn btn-outline-primary btn-sm mt-3 view-btn" onclick="toggleMore(this)">
+                    View More
+                  </button>
+                </div>
+              </div>
+
+              <!-- KỸ NĂNG -->
+              <div class="col-12">
+                <div class="section bg-light rounded shadow-sm p-4 text-center text-md-start">
+                  <i class="fas fa-wrench fa-3x mb-3 text-secondary"></i>
+                  <h2 class="section-title fw-bold section-header">Kỹ năng</h2>
+
+                  <div class="more-content" style="display: none;">
+                    <div class="kynang">English</div>
+                    <div class="kynang">Bán hàng</div>
+                    <div class="kynang">HTML / CSS</div>
+                  </div>
+
+                  <button class="btn btn-outline-primary btn-sm mt-3 view-btn" onclick="toggleMore(this)">
+                    View More
+                  </button>
+                </div>
+              </div>
+
+              <!-- SỞ THÍCH -->
+              <div class="col-12">
+                <div class="section bg-light rounded shadow-sm p-4 text-center text-md-start">
+                  <i class="fas fa-heart fa-3x mb-3 text-secondary"></i>
+                  <h2 class="section-title fw-bold section-header">Sở thích</h2>
+
+                  <div class="more-content" style="display: none;">
+                    <hr>
+                    <div class="hobby text-center">
+                      <i class="fas fa-music fa-2x"></i>
+                      <div>Âm nhạc</div>
+                    </div>
+                    <div class="hobby text-center">
+                      <i class="fas fa-plane fa-2x"></i>
+                      <div>Du lịch</div>
+                    </div>
+                    <div class="hobby text-center">
+                      <i class="fas fa-gamepad fa-2x"></i>
+                      <div>Game</div>
+                    </div>
+                  </div>
+
+                  <button class="btn btn-outline-primary btn-sm mt-3 view-btn" onclick="toggleMore(this)">
+                    View More
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chứng chỉ - Giải thưởng -->
+      <div class="chungchigiaithuong my-5" id="chungchi">
+        <h2 class="text-center text-primary fw-bold mb-5 fs-2">Chứng chỉ - Giải thưởng</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="card h-100 shadow-sm border-0 rounded overflow-hidden">
+              <div class="row g-0 align-items-center">
+                <div class="col-5">
+                  <img src="images/Cert_DBI.png" class="img-fluid w-100 h-100" style="object-fit: contain;" alt="Chứng chỉ chuyên gia bán hàng">
+                </div>
+                <div class="col-7">
+                  <div class="card-body py-3">
+                    <h5 class="card-title fw-bold mb-2">CHỨNG CHỈ CHUYÊN GIA BÁN HÀNG</h5>
+                    <p class="card-text small text-muted mb-0">Chứng nhận bán hàng từ công ty TNHH Lectra Việt Nam</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="card h-100 shadow-sm border-0 rounded overflow-hidden">
+              <div class="row g-0 align-items-center">
+                <div class="col-5">
+                  <img src="images/Cert_PRF.png" class="img-fluid w-100 h-100" style="object-fit: contain;" alt="Chứng chỉ HTML CSS">
+                </div>
+                <div class="col-7">
+                  <div class="card-body py-3">
+                    <h5 class="card-title fw-bold mb-2">CHỨNG CHỈ XÂY DỰNG WEBSITE VỚI HTML & CSS</h5>
+                    <p class="card-text small text-muted mb-0">Chứng nhận từ Funix</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="card h-100 shadow-sm border-0 rounded overflow-hidden">
+              <div class="row g-0 align-items-center">
+                <div class="col-5">
+                  <img src="images/Cert_WEB.png" class="img-fluid w-100 h-100" style="object-fit: contain;" alt="Chứng chỉ điện điện tử">
+                </div>
+                <div class="col-7">
+                  <div class="card-body py-3">
+                    <h5 class="card-title fw-bold mb-2">CHỨNG CHỈ ĐIỆN VÀ ĐIỆN TỬ CƠ BẢN</h5>
+                    <p class="card-text small text-muted mb-0">Chứng nhận từ Đại học SPKTHY</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dự án -->
+      <div class="Duan my-5 text-center" id="duan">
+        <h2 class="text-primary fw-bold mb-5 fs-2">Dự án</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-4 col-md-6 col-12">
+            <img src="images/project_1.png" class="img-fluid rounded shadow-sm" alt="Dự án 1">
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <img src="images/project_2.png" class="img-fluid rounded shadow-sm" alt="Dự án 2">
+          </div>
+          <div class="col-lg-4 col-md-12 col-12">
+            <img src="images/project_3.png" class="img-fluid rounded shadow-sm" alt="Dự án 3">
+          </div>
+        </div>
+      </div>
+
+      <!-- Liên hệ -->
+      <div class="contact my-5 text-center">
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-4 col-md-12 col-12">
+            <a href="https://www.facebook.com/profile.php?id=100005702264366" class="text-primary">
+              <i class="fab fa-facebook fa-3x mb-2"></i>
+              <p class="fw-bold">Facebook</p>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-12 col-12">
+            <a href="#" class="text-dark">
+              <i class="fab fa-github fa-3x mb-2"></i>
+              <p class="fw-bold">Github</p>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-12 col-12">
+            <a href="https://www.linkedin.com/in/duy-dang-546063175/" class="text-primary">
+              <i class="fab fa-linkedin fa-3x mb-2"></i>
+              <p class="fw-bold">LinkedIn</p>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    // Xác thực email
+    function showInfo() {
+      const email = document.getElementById('emailInput').value;
+      if (email.trim() !== '') {
+        document.getElementById('email-gate').style.display = 'none';
+        document.getElementById('personal-info').style.display = 'block';
+      } else {
+        alert('Vui lòng nhập email!');
+      }
+    }
+
+    // Chức năng View More / View Less
+    function toggleMore(button) {
+      const section = button.closest('.section');
+      //const sectionContent = section.querySelector('.section-content');
+      const moreContent = section.querySelector('.more-content');
+      if (moreContent.style.display === 'none') {
+        moreContent.style.display = 'block';
+        //sectionContent.style.display = 'block';
+        button.textContent = 'View Less';
+      } else {
+        moreContent.style.display = 'none';
+        //sectionContent.style.display = 'none';
+        button.textContent = 'View More';
+      }
+    }
+  </script>
+</body>
+</html>
